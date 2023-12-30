@@ -92,3 +92,36 @@ we can see in the above example the we are trying to find subdomain of ***amrita
   ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/5889e85a-be22-419c-b3d7-c7fd7cfa7942)
 
 we can see that we got email  ganesh@am.amrita.edu 
+
+
+
+
+## Vulnerability Analysis ##
+
+
+### Nikto ###
+
+- Nikto is a powerful tool used by hackers and penetration testers to scan websites for vulnerabilities. 
+- It helps identify the weakest link in a target, making attacks more efficient. It  requires specific types of information like IP addresses, web domains, or SSL-enabled websites to perform scans.
+
+`nikto -h ip or domain_name` 
+
+ The above command takes ip or domain name as input and scans for vurnerabilities
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/f65876b9-f264-409e-83fc-01d3d5fc567f)
+
+when we can ***amrita.edu*** its give some results such as
+
+***target ip*** 
+***target port***
+
+
+`nikto -h ip or domain -ssl`
+
+this command helps to  scan website that uses https 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/f65876b9-f264-409e-83fc-01d3d5fc567f)
+
+so we can see the output it is giving the ssl information 
+
+
