@@ -9,6 +9,9 @@
 
 
 
+## Information Gathering Tools ##
+
+
 
 ### Nmap ###
 
@@ -65,3 +68,27 @@ Netdiscover  used to inspect your network ARP traffic, or find network addresses
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/243e5085-d404-4493-886d-040ff50f23b4)
 
 
+
+### Dmitry ###
+
+Dmitry stands for **DeepMagic** Information Gathering Tool. This tool is mainly used for informatation gathering it help in getting many useful info like
+emails related to website , finding subdomain , where the server is located etc.
+
+
+	dmitry -s domain 
+
+This command will help in finding the sub domains of the website main domain 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/f1f59c9a-1935-4799-be24-b8dde8577125)
+
+we can see in the above example the we are trying to find subdomain of ***amrita.edu*** we can see  that tool have provided as with subdomains info 
+
+
+
+	dmitry -e domain
+
+ with the  help ***-e*** flag we can find the emails related to that domain 
+
+  ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/5889e85a-be22-419c-b3d7-c7fd7cfa7942)
+
+we can see that we got email  ganesh@am.amrita.edu 
