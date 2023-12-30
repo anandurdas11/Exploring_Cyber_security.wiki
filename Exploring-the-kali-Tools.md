@@ -59,4 +59,9 @@ This -sP flag help in discovering the live hosts in the network
 Netdiscover  used to inspect your network ARP traffic, or find network addresses using auto scan mode, which will scan for common local networks.
 
 
+	sudo netdiscover -r network_address
+
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/243e5085-d404-4493-886d-040ff50f23b4)
+
 
