@@ -17,7 +17,7 @@
 
 NMAP, the Network Mapper. NMAP is designed for network exploration and security auditing. It can scan a host or series of hosts using IP packets looking for hosts and devices and the ports, services, and applications running on those hosts and devices.
 
-##### NMAP SCAN TYPES
+ NMAP SCAN TYPES
 
 -sS TCP SYN stealth port scan (default for root user)
 
