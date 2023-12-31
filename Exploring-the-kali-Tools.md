@@ -125,7 +125,18 @@ this command helps to  scan website that uses https
 so we can see the output it is giving the ssl information 
 
 
+### Legion ###
 
+This tool gives information about various services and other information machines like cves etc.
+It also gives info various scripts that can be used on the target.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/5ed51564-df84-4bb0-9836-7d11224544b4)
+
+The image shows the various `services` that are running on the target machine 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/754d697a-bd7c-47e3-b473-cf5151ca49a5)
+
+The above image shows various `scripts` the machine is vulnerable too.
 
 
 
