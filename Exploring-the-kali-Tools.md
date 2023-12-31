@@ -213,3 +213,28 @@ As the name is it used to identify the type of hashes that is given as input fur
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/194f32ed-f9b9-47f0-8380-05fe7ded9feb)
 
 Is we can see in the above image the given input hash MD5 
+
+
+### Hashcat ###
+
+It is tool that is used for cracking the password hashes 
+
+suppose we have a password that is encrypted by md5 hash like this 
+
+`e10adc3949ba59abbe56e057f20f883e`
+
+so we have to crack it 
+
+`sudo  hashcat -m 0 -a 0 passwork.txt /usr/share/wordlists/sqlmap.txt -o cracked2.txt`
+
+what the above command mean is that where using `hashcat` `-m 0` means md5 which can found in the hashcat man page `-a 0` it is specifying the attack type in our case straight then we are the giving the file that contains password hash i.e `passwork.txt` then specify the path of the wordlist to crack it then we define the output file by `-o`
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/414f55d7-502a-4770-8585-b5adce09b323)
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/414f55d7-502a-4770-8585-b5adce09b323)
+
+Here we can see that it showing that the password is cracked now if we try to read the output file by ` sudo cat cracked2.txt` we get the following output shown below: 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/1977b2b1-001b-4e82-8980-b1fe6e5de8b2)
+
+
