@@ -186,3 +186,18 @@ It take input the website url and the wordlist to use.
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ffecbe52-d4e4-4908-89f6-9dbc78dfffb0)
 
 So we can see after giving the url and selecting the wordlist it scans for the hidden directories.
+
+
+## Database  Management ##
+
+
+### SqlMap ###
+
+sqlmap is an **open-source penetration tool** that automates the process of detecting and exploiting SQL injection flaws and taking over database servers.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/65ee2b06-8841-4826-8d32-08ee8e34d523)
+
+
+`sudo sqlmap -u "http://192.168.219.129/mutillidae/index.php?page=user-info.php" -dbs`
+
+This command helps in scanning the specifying url and scanning for databases
