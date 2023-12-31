@@ -260,4 +260,16 @@ Here we can see that it showing that the password is cracked now if we try to re
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/1977b2b1-001b-4e82-8980-b1fe6e5de8b2)
 
+### Medussa ###
+
+Medusa is a modular, speedy, and parallel, login brute-forcer. It is a very powerful and lightweight tool. Medusa tool is used to brute-force credentials in as many protocols as possible which eventually lead to remote code execution. It currently has over 21 modules, some of which are:  PcAnywhere, POP3, CVS, FTP etc.
+
+So lets try bruteforce into ssh of a user named `test`
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/8858fabf-9f93-49fd-a271-0553c7b91552)
+
+`medusa -h 192.168.219.141 -u test -P /usr/share/wordlists/rockyou.txt -M ssh -n 22`
+
+This is command used here `-h` specify the host `-u` for username `-P` for password list `-M` for specifying the service `-n `  to specify the port and we can see here  that the password is 
+`12345`
 
