@@ -138,6 +138,18 @@ The image shows the various `services` that are running on the target machine
 
 The above image shows various `scripts` the machine is vulnerable too.
 
+### Nmap Script ##
+
+The **N**map **S**cripting **E**ngine (NSE) is an incredibly powerful addition to Nmap, extending its functionality quite considerably. NSE Scripts are written in the _Lua_ programming language, and can be used to do a variety of things: from scanning for vulnerabilities, to automating exploits for them.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/1d9f0c81-74fd-4fbf-98cb-c6d20fdab231)
+
+So we can see that when run the scan on the targe machine `192.168.219.129` we got see  that it is vulnerable to script `ftp-anon` so we can try to exploit it.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/4a20d1e1-e928-44a0-abf1-d5cfa63450cb)
+
+So we can see that we use anonymous as the username and password we get the fpt connection to target machine and we are `in!!!`.
+
 
 
 ## Web Application analysis ##
