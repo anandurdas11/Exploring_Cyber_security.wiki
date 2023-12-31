@@ -205,7 +205,7 @@ This command helps in scanning the specifying url and scanning for databases
 
 ## Password Attacks ##
 
-### Hash Identifier###
+### Hash Identifier ###
 
 As the name is it used to identify the type of hashes that is given as input further based on the hash information we can crack hash using any other tools.
 
