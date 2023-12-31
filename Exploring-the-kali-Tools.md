@@ -174,3 +174,15 @@ WhatWeb identifies websites. It recognises web technologies including content ma
 `whatweb -v -a 1 website or ip_of_website `
 
 This command scans website with aggression level set to 1 -v is for more readablility 
+
+### Dirbuster ###
+
+DirBuster is a multi threaded java application designed to brute force directories and files names on web/application servers. It helps in finding the hidden directories in the websites.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/5d6723fb-4971-47c7-9ab0-18fbd52431fc)
+
+It take input the website url and the wordlist to use.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ffecbe52-d4e4-4908-89f6-9dbc78dfffb0)
+
+So we can see after giving the url and selecting the wordlist it scans for the hidden directories.
