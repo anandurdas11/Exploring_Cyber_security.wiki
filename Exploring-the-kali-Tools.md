@@ -125,3 +125,52 @@ this command helps to  scan website that uses https
 so we can see the output it is giving the ssl information 
 
 
+
+
+
+
+## Web Application analysis ##
+
+
+### Burp suite ###
+
+
+Burp Suite is a cybersecurity tool designed for web application security testing.
+It is help in finds bugs in the websites and is gui based tool.
+
+There are 3 additions of burp suite 
+
+1. Burp suite community (Free)
+2. Burp suite  professional 
+3. Burp suite Enterprise 
+
+It contain many features some  them are 
+
+- **Proxy:** Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
+
+- **Intruder:** Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
+
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/d5b6f760-9ada-4df4-8850-538959d78de9)
+
+this proxy tab of burp suite we can turn on intercept and intercept the request.
+Like shown below 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/f3849e8c-c9c4-4fdc-9c62-ff3a309e5433)
+
+Here we are requesting a login we can see below how the request is send 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/35146982-76bc-4db1-bffd-5414ed5fa88d)
+
+so we can manipulate the request and forward it or we can perform brutteforce and other attacks.
+
+
+### What Web ###
+
+WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/88f396ec-d48c-4bbe-acc1-2800cf02f65c)
+
+`whatweb -v -a 1 website or ip_of_website `
+
+This command scans website with aggression level set to 1 -v is for more readablility 
