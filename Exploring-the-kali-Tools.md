@@ -201,3 +201,15 @@ sqlmap is an **open-source penetration tool** that automates the process of de
 `sudo sqlmap -u "http://192.168.219.129/mutillidae/index.php?page=user-info.php" -dbs`
 
 This command helps in scanning the specifying url and scanning for databases
+
+
+## Password Attacks ##
+
+### Hash Identifier###
+
+As the name is it used to identify the type of hashes that is given as input further based on the hash information we can crack hash using any other tools.
+
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/194f32ed-f9b9-47f0-8380-05fe7ded9feb)
+
+Is we can see in the above image the given input hash MD5 
