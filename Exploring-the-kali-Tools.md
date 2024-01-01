@@ -339,3 +339,21 @@ In this  command we will specfying the interface `-i` `-b` for bssid `-v` for ve
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/fbec76a6-7dfb-42c7-b099-98522a8ef3a0)
 
 So we can see here that we are trying to brutteforce the password.
+
+
+
+## Exploitation tools ##
+
+
+### Searchsploit ###
+
+**SearchSploit** is a command-line search tool for Exploit-DB that allows you to take a copy of the Exploit Database with you. SearchSploit is very useful for security assessments when you don’t have Internet access because it gives you the power to perform detailed offline searches for exploits in the saved Exploit-DB.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/15744658-a41e-4432-8ff2-218e37d4c2bb)
+
+suppose we are taking the vulnerable machine here i.e `192.168.219.129` we get some info about the services that are running on the port here take port `21` so the service running on the port `21`
+is `vsftpd 2.3.4` if try check for the possible exploit in `searchsploit` we get the following result:
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/170d229d-56f8-45ba-99e1-924e66de7671)
+
+So we can see that `vsftpd 2.3.4` is vulnerable to `Backdoor command execution` it also gives info where can find it here we can `2 option shows metasploit`.
