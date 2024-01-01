@@ -291,3 +291,36 @@ So in the above image we are using `wifite` with wordlist `rockyou.txt` , We can
 
 So it wait for `pmkid` capture then it performs `deauth` attack on the clients then captures the `handshake` and try to `crack` the password by `brutteforce`.
 
+
+### Aircrack-ng ###
+
+Aircrack is an **all in one packet sniffer**, **WEP** and **WPA/WPA2 cracker**, **analyzing tool** and **a hash capturing tool**. It is a tool used for wifi hacking. It helps in capturing the package and reading the hashes out of them and even cracking those hashes by various attacks like dictionary attacks.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b3313f52-df0f-4f91-b3d4-3a219edd1b53)
+
+We first connect the wireless adapter to the machine we can see wireless interface `wlan0`
+Then we turn on the monitor mode on the `wlan0` using the command 
+
+	 airmon-ng start wlan0 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/2a100835-80a0-4aee-8630-f784e8cd43ea)
+
+we use the `airodump-ng` command to check for the available wifi networks we get the following output.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/03a8c1d2-5a73-439b-922f-74d4e6e5b740)
+
+we see here various wifi with` bssid` `channel number `etc.
+we have select any  bsssid we can use the following command to monitor it.
+`airodump-ng -c 10 --bssid of the network -w interface name `
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/6bb01219-538c-4b44-adee-ba978614d065)
+
+It showing the information about the `station` that is connected to  we can send the `deauthentication` codes and capture the` handshake` .
+For sending  the `deauthentication` following the command :
+`aireplay-ng -0 2 -a _STATION BSSID_ -c _NETWORK BSSID_ wireless interface`
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/770a93f7-c68e-45d6-80e8-b4bd2d1caaed)
+
+It wait and capture the packet and using the .pcap file we can crack the password 
+
+
