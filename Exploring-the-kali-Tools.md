@@ -365,10 +365,12 @@ Metasploit is **an open-source platform that supports vulnerability research, e
 
 In the previous tool we found that the `vsftpd 2.3.4` can be exploited using a exploit in `metasploit` let's try to exploit it.
 
+![Screenshot 2024-01-01 213242](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/4ceaee44-0753-489c-b865-e54a578e7864)
 
 
 In this image we see that the exploit for `vsftpd 2.3.4` we have to select it by saying `use 1` after that we will give the target ip `192.168.219.129` after setting ip we will just type the command `exploit` and we get the following result.
 
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/91c57c5d-a79b-4453-bd54-79c940b2c274)
 
 
 we can see that we got shell on the target machine .
