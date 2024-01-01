@@ -323,4 +323,19 @@ For sending  the `deauthentication` following the command :
 
 It wait and capture the packet and using the .pcap file we can crack the password 
 
+### Reaver ###
 
+Reaver performs a brute force attack against an access point’s Wi-Fi Protected.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/9c415d5a-b751-40c1-8507-bac4e76f01d8)
+
+First we can scan the available networks with `airodump-ng` and selected one network and we will take the `bssid` of that network and we will give the input to the `reaver` and try to `brutteforce` 
+the `password`.
+
+`sudo reaver -i wlan0mon -b 7C:45:D0:0B:60:E8 -v`
+
+In this  command we will specfying the interface `-i` `-b` for bssid `-v` for verbosity.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/fbec76a6-7dfb-42c7-b099-98522a8ef3a0)
+
+So we can see here that we are trying to brutteforce the password.
