@@ -273,3 +273,21 @@ So lets try bruteforce into ssh of a user named `test`
 This is command used here `-h` specify the host `-u` for username `-P` for password list `-M` for specifying the service `-n `  to specify the port and we can see here  that the password is 
 `12345`
 
+
+
+## Wireless attacks ##
+
+
+### Wifite ###
+
+Wifite is a tool to audit WEP or WPA encrypted wireless networks. It uses aircrack-ng, pyrit, reaver, tshark tools to perform the audit.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b87d46a2-4528-4158-9d56-c9c468201260)
+
+So in the above image we are using `wifite` with wordlist `rockyou.txt` , We can see many wifi network around as and there encryption now suppose we are attacking  the wifi `Oneplus 7` then we select it then 
+
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/e2eaeb59-c132-4e97-8f2f-12dc4d0e8ee2)
+
+So it wait for `pmkid` capture then it performs `deauth` attack on the clients then captures the `handshake` and try to `crack` the password by `brutteforce`.
+
