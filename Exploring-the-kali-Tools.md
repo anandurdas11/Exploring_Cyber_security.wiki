@@ -385,6 +385,48 @@ This command is used to convert the object file to execute table .
 
 This tool Nasm very useful when we have understand the machine level language and what it does.
 
+
+### Radare2 ###
+
+Radare2 is an open-source framework for reverse engineering and binary analysis. It provides a comprehensive set of tools for examining, analyzing, and understanding binary files.
+
+Utilities available in Radare2 are mentioned below:
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/69f7effa-0aa8-49f5-886a-8c9ccfdb41d8)
+
+`rasm2 -d 9090`
+
+this command will diassemble the hexadecimal value 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/6a885798-8a9f-4041-afd4-7b72bcb6d9c3)
+
+`9090` stands for no operation.
+
+we can take another lets try `6060`
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b0952ead-c4b6-45b1-b902-07dbe4501107)
+
+so hexa stands for `pushal`
+
+It helps convert back to hex 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ad0c7a8f-f37d-4030-a3da-793bb24b2705)
+
+We can also analyze the binary file with radare2 lets take simple c program 
+
+		#include<stdio.h>
+		 void main(){
+		 int a = 9,b=8;
+		  int result = a+b;
+		  printf(result);
+		 }
+
+Now  we generate executable and analyze it 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/12760f36-7122-4597-a254-86a75b7560c8)
+
+So we can see that we getting the assembly code and we can analyze it.
+
 ## Exploitation tools ##
 
 
