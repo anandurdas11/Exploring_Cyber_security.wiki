@@ -419,3 +419,17 @@ This image shows the traffic that is captured by browsing the internet we can ch
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/65145515-dd71-4175-be55-741650ffa19b)
 
 we type `http` search tab we get the all the http request in the capture.
+
+### TcpDump ###
+
+This program allows you to dump the traffic on a network. tcpdump is able to examine IPv4, ICMPv4, IPv6, ICMPv6, UDP, TCP, SNMP, AFS BGP, RIP, PIM, DVMRP, IGMP, SMB, OSPF, NFS and many other packet types.
+
+It can be used to print out the headers of packets on a network interface, filter packets that match a certain expression. You can use this tool to track down network problems, to detect attacks or to monitor network activities.
+
+`sudo tcpdump -i eth0 -v ` 
+
+we use `tcpdump` command to run tcpdump `-i` to specify interface here we are using `eth0` interface that is ethernet `-v`  increase the verbosity are make the output more readable.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/2b7236f3-3447-4e2e-a6de-19788a0f45f4)
+
+when we are opening the website we get info which protocol being used and the header content of that protocol that is being used.
