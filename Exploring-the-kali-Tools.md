@@ -341,6 +341,49 @@ In this  command we will specfying the interface `-i` `-b` for bssid `-v` for ve
 So we can see here that we are trying to brutteforce the password.
 
 
+## Reverse Engineering ##
+
+
+### Nasm ###
+
+NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+
+NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
+
+Lets try take simple assembly language code that prints hello world to execute able code and then try to analyze it.
+
+	section .data
+	    hello_message db 'Hello, World!', 0
+	
+	section .text
+	    global _start
+
+	_start:
+    ; write hello message to stdout
+    mov eax, 4         ; syscall number for sys_write
+    mov ebx, 1         ; file descriptor 1 (stdout)
+    mov ecx, hello_message ; pointer to the message
+    mov edx, 13        ; length of the message
+    int 0x80           ; make syscall
+
+    ; exit the program`
+    mov eax, 1         ; syscall number for sys_exit
+    xor ebx, ebx       ; exit code 0
+    int 0x80           ; make syscall
+
+we try execute the above code using `NASM`.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/325e2df8-635c-4886-8828-990b488dea25)
+
+`nasm -f elf32 hello.asm -o hello.o`
+
+this command converts assembly code to object file.
+
+`ld -m elf_i386 hello.o -o hello`
+
+This command is used to convert the object file to execute table .
+
+This tool Nasm very useful when we have understand the machine level language and what it does.
 
 ## Exploitation tools ##
 
