@@ -433,3 +433,22 @@ we use `tcpdump` command to run tcpdump `-i` to specify interface here we are us
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/2b7236f3-3447-4e2e-a6de-19788a0f45f4)
 
 when we are opening the website we get info which protocol being used and the header content of that protocol that is being used.
+
+
+### Macchanger ###
+
+GNU MAC Changer is an utility that makes the maniputation of MAC addresses of network interfaces easier. MAC addresses are unique identifiers on networks, they only need to be unique, they can be changed on most network hardware.
+
+So we will try to change  original `MAC` of the machine .
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/eea3920b-1218-465e-9190-e8c7627c13e7)
+
+So we can see that the original mac is ` 00:0c:29:6f:8e:75 `
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b9f2a86c-8df1-4434-b4cb-21ad6210eaa5)
+
+Our previous `00:0c:29:6f:8e:75` we are changing to `00:a6:29:66:86:76`.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ec59414c-a65b-4e1f-8956-7b6f1e4ee290)
+
+we can see that the mac address is changed.
