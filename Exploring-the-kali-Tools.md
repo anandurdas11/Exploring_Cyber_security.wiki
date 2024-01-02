@@ -398,3 +398,24 @@ Here we are listening for the incoming connection using the` expliot/multi/handl
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ef7fdea8-67c3-48c9-85c1-fc22876492ab)
 
 So we can see that we got `reverse shell` access to the target system and we can see the system info by typing `sysinfo` command.
+
+
+## Sniffing and Spoofing tools ##
+
+### Wireshark ###
+
+Wireshark is **a free and open-source packet analyzer tool used for network troubleshooting, analysis, and communication protocol development and education**. It captures network traffic from ethernet, Bluetooth, wireless (IEEE.802.11), and frame relay connections, among others, and stores that data for offline analysis.
+
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/a3f3e076-d440-46da-9f7f-94c81771908d)
+
+This image shows the main page of the wireshark it contains many options for capturing the traffic the we select interface eg `eth0` for etherenet we can see that some traffic going through `eth0`
+we can select the `interface` and start the capture.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/67412ef9-6403-4425-af9e-7830a5809bc4)
+
+This image shows the traffic that is captured by browsing the internet we can check various protocals eg lets check `http`
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/65145515-dd71-4175-be55-741650ffa19b)
+
+we type `http` search tab we get the all the http request in the capture.
