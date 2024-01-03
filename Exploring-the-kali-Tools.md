@@ -537,3 +537,36 @@ Our previous `00:0c:29:6f:8e:75` we are changing to `00:a6:29:66:86:76`.
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ec59414c-a65b-4e1f-8956-7b6f1e4ee290)
 
 we can see that the mac address is changed.
+
+
+## Social Engineering Tools ##
+
+### SET(Social Engineering Tool kit) ###
+
+The Social-Engineer Toolkit (SET) is an open-source Python-driven tool aimed at penetration testing around Social-Engineering.It can be used to perform various social engineering attacks like email phisphing, site phisphing etc.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/acc723d5-d0d3-47c4-90fa-f80a4edb1674)
+
+The above image shows the list of attack that we can perform.
+
+So here we will be take a look at `Website Attack Vectors` this mainly used for web based attacks.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/55167477-7982-4c5a-8e09-e019e52bca96)
+
+So we can see here there many methods so here we are intersted in getting the Credential of the users so we will select 3.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/d5bb99aa-99b4-40ed-9e1e-ada54a958139)
+
+So in this also we have many options i.e we can clone a website or we can use template we will trying to clone `tryhackme.com/login` 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/26d57f66-fb0c-41f2-95cd-1580f190c195)
+
+So we have cloned the webpage and we are giving the server ip where it will give the details and after cloning the site is up running in the server port 80.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/22e60a5f-ace3-4579-87df-15b4785402ca)
+
+So this the cloned website we can see that it looks exactly like the original tryhackme login page so we put here some details and check whether we can get it or not .
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/423efb5c-3600-4bb8-be4f-146956a08c58)
+
+So we see here that successfully got email and password detials.
