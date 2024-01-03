@@ -581,6 +581,39 @@ We upload the generated shell
 We connect to the uploaded shell and we get shell on the target site.
 
 
+## Reporting Tools ##
+
+
+## Cherry tree ##
+
+CherryTree is a hierarchical note taking application, featuring rich text, syntax highlighting, images handling, hyperlinks, import/export with support for multiple formats, support for multiple languages, and more.
+
+![Screenshot 2024-01-03 223924](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b2db26a5-34d4-40af-ae89-901049dcb1e5)
+
+
+### Pipal ###
+
+Pipal is a password analysis and research tool used to analyze password lists and patterns, providing insights into password security and helping identify common or weak passwords.
+
+![Screenshot 2024-01-03 225354](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/8a0a8f94-e3c6-455a-a0b1-c9737ecfc51d)
+
+so we  can see that it analyzed the sqlmap.txt and give the features in inside it.
+
+### Cutycapt ###
+
+CutyCapt is a small cross-platform command-line utility to capture WebKit’s rendering of a web page into a variety of vector and bitmap formats, including SVG, PDF, PS, PNG, JPEG, TIFF, GIF, and BMP.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/a42f9f97-2a12-4d40-bd7a-beff215bd596)
+
+Here we are trying to get the instgram image 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/1900adf3-8986-44b9-aa34-02512c103b1e)
+
+When say `display insta.jpg` we get the above output.
+
+
+
+
 ## Social Engineering Tools ##
 
 ### SET(Social Engineering Tool kit) ###
