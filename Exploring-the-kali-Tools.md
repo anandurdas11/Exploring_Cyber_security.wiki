@@ -539,6 +539,39 @@ Our previous `00:0c:29:6f:8e:75` we are changing to `00:a6:29:66:86:76`.
 we can see that the mac address is changed.
 
 
+### Powersploit ###
+
+PowerSploit is a collection of PowerShell scripts that aid penetration testers and red teamers in various post-exploitation activities on Windows systems.
+It generally contains many powershell scripts that help in perform further exploitation in windows.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/131c0006-bede-41ff-9926-d2ac893c7c4c)
+
+We can see here there are many scripts like `Antivirusbypass` , `Codeexecution` etc.
+Suppose we send any powershell payload to windows machine we start listening for the incoming connection using `multi/handler` then we can get reverse shell .
+
+
+### Netcat ###
+
+A simple Unix utility which reads and writes data across network connections using TCP or UDP protocol. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts. At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+
+### Weevely ###
+
+Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/29f06f49-a102-40b7-afdb-a3e76988d446)
+
+We create a backdoor using the command `sudo weevely generate pass shell.php`
+
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/511c724b-835b-4cc3-bd99-ffe17bbe68b5)
+
+We upload the generated shell 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/3612a704-3163-4992-9184-675362294b92)
+
+We connect to the uploaded shell and we get shell on the target site.
+
+
 ## Social Engineering Tools ##
 
 ### SET(Social Engineering Tool kit) ###
