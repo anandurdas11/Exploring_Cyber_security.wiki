@@ -557,6 +557,12 @@ Suppose we send any powershell payload to windows machine we start listening for
 
 A simple Unix utility which reads and writes data across network connections using TCP or UDP protocol. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts. At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/79051cb9-c225-4e82-b886-f0e12711d516)
+
+suppose when generated and ran the payload in the target machine we got the reverse shell using netcat
+
+
 ### Weevely ###
 
 Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
