@@ -570,3 +570,29 @@ So this the cloned website we can see that it looks exactly like the original tr
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/423efb5c-3600-4bb8-be4f-146956a08c58)
 
 So we see here that successfully got email and password detials.
+
+
+### Maltego ###
+
+Maltego is a tool that leverages open-source intelligence (OSINT).Maltego is a vital tool in the arsenal of a penetration tester. As a graphical link analysis tool, it lets you visualize connections within complex data sets, displaying interconnected links. By analyzing information from various sources such as public websites, email addresses, social media, and cryptocurrency transactions, Maltego aids in uncovering hidden relationships and patterns.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/7bb03d56-b560-42c5-8716-3d55f42c8a01)
+
+So this the GUI of maltego .
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/52056148-5a1a-4d40-86c2-c3d3252e77be)
+
+As we seen earlier about maltego gives graphical representation so we create new graph we can select ant entity type based on the information that we have.
+So here suppose we have website link www.instagram.com 
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/1491257a-6d48-4c0a-a49d-6d89037ccedb)
+
+So created the website entity, and now we will start scanning.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/4470ec50-9be0-4aa6-82c5-e608a2f43cc5)
+
+when say run all transformer we select many options like `what format file we should select` what keywords we should look for etc.
+
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/3b5dfbae-f2d8-4796-ae6a-06aa3f9be49c)
+
+So we can see here we got some info like `email,ip,google-analytics` this tools more useful when there many sensitive data exposure on website.
