@@ -539,6 +539,9 @@ Our previous `00:0c:29:6f:8e:75` we are changing to `00:a6:29:66:86:76`.
 we can see that the mac address is changed.
 
 
+## Post exploitation ##
+
+
 ### Powersploit ###
 
 PowerSploit is a collection of PowerShell scripts that aid penetration testers and red teamers in various post-exploitation activities on Windows systems.
