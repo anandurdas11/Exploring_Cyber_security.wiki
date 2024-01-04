@@ -475,7 +475,13 @@ Service enumeration
 
 ### Reaver ###
 
-Reaver performs a brute force attack against an access point’s Wi-Fi Protected.
+High Level summary 
+
+> Reaver performs a brute force attack against an access point’s Wi-Fi Protected.
+
+Recommendation
+
+> It can be used to find the acces point and launch a brute force attack .
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/9c415d5a-b751-40c1-8507-bac4e76f01d8)
 
@@ -490,17 +496,28 @@ In this  command we will specfying the interface `-i` `-b` for bssid `-v` for ve
 
 So we can see here that we are trying to brutteforce the password.
 
+Service enumeration
+
+> N/A
 
 ## Reverse Engineering ##
 
 
 ### Nasm ###
 
-NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+High Level summary
 
-NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
+> NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+> 
+> NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
+> 
+> Lets try take simple assembly language code that prints hello world to execute able code and then try to analyze it.
 
-Lets try take simple assembly language code that prints hello world to execute able code and then try to analyze it.
+Recommendation 
+
+> It can be used when we have run and analyze the assembly level code.
+
+
 
 	section .data
 	    hello_message db 'Hello, World!', 0
@@ -538,11 +555,17 @@ This tool Nasm very useful when we have understand the machine level language an
 
 ### Radare2 ###
 
-Radare2 is an open-source framework for reverse engineering and binary analysis. It provides a comprehensive set of tools for examining, analyzing, and understanding binary files.
+High Level summary 
+
+> Radare2 is an open-source framework for reverse engineering and binary analysis. It provides a comprehensive set of tools for examining, analyzing, and understanding binary files.
+
+Recommendation 
+
+> It mainly recommended to use when we work with hexadecimal code .
 
 Utilities available in Radare2 are mentioned below:
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/69f7effa-0aa8-49f5-886a-8c9ccfdb41d8)
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/602dfa91-1e0b-4c39-af28-6d2affe9f872)
 
 `rasm2 -d 9090`
 
@@ -577,12 +600,24 @@ Now  we generate executable and analyze it
 
 So we can see that we getting the assembly code and we can analyze it.
 
+
+Service enumeration 
+
+> N/A
+
+
 ## Exploitation tools ##
 
 
 ### Searchsploit ###
 
-**SearchSploit** is a command-line search tool for Exploit-DB that allows you to take a copy of the Exploit Database with you. SearchSploit is very useful for security assessments when you don’t have Internet access because it gives you the power to perform detailed offline searches for exploits in the saved Exploit-DB.
+High Level Summary 
+
+> **SearchSploit** is a command-line search tool for Exploit-DB that allows you to take a copy of the Exploit Database with you. SearchSploit is very useful for security assessments when you don’t have Internet access because it gives you the power to perform detailed offline searches for exploits in the saved Exploit-DB.
+
+Recommendation 
+
+> It is recommended to use we got the details of some devices like service info we have to find the whether or not there exit any exploit or not .
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/15744658-a41e-4432-8ff2-218e37d4c2bb)
 
@@ -593,10 +628,20 @@ is `vsftpd 2.3.4` if try check for the possible exploit in `searchsploit` we get
 
 So we can see that `vsftpd 2.3.4` is vulnerable to `Backdoor command execution` it also gives info where can find it here we can `2 option shows metasploit`.
 
+Service enumeration
+
+> N/A
 
 ### Metasploit ###
 
-Metasploit is **an open-source platform that supports vulnerability research, exploit development, and the creation of custom security tools**.It contains many exploits and we can get exploit to many well known vulnerabilities. And it also supports some scanners to.
+High Level summary 
+
+> Metasploit is **an open-source platform that supports vulnerability research, exploit development, and the creation of custom security tools**.It contains many exploits and we can get exploit to many well known vulnerabilities. And it also supports some scanners to.
+
+Recommendation
+
+> It can be used when we have to exploit any CVE that is in the target system or any other   
+> vulnerability that exploited using Metasploit.
 
 In the previous tool we found that the `vsftpd 2.3.4` can be exploited using a exploit in `metasploit` let's try to exploit it.
 
@@ -611,9 +656,20 @@ In this image we see that the exploit for `vsftpd 2.3.4` we have to select it by
 we can see that we got shell on the target machine .
 
 
+Service enumeration
+
+> It helps check whether service can be exploited or not 
+
+
 ### Msfvenom ###
 
-By using the msfvenom we can generate payload means a backdoor or virus to gain the access to the target computer.
+High Level summary 
+
+> By using the msfvenom we can generate payload means a backdoor or virus to gain the access to the target computer.
+
+Recommendation 
+
+> It is recommended to use when we have to create custom payload for gaining access to the target system.
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/6c9e9787-4635-4cc0-a8f5-91ae295a230f)
 
@@ -634,12 +690,22 @@ Here we are listening for the incoming connection using the` expliot/multi/handl
 
 So we can see that we got `reverse shell` access to the target system and we can see the system info by typing `sysinfo` command.
 
+Service enumeration
+
+> N/A
 
 ## Sniffing and Spoofing tools ##
 
 ### Wireshark ###
 
-Wireshark is **a free and open-source packet analyzer tool used for network troubleshooting, analysis, and communication protocol development and education**. It captures network traffic from ethernet, Bluetooth, wireless (IEEE.802.11), and frame relay connections, among others, and stores that data for offline analysis.
+High Level summary 
+
+> Wireshark is **a free and open-source packet analyzer tool used for network troubleshooting, analysis, and communication protocol development and education**. It captures network traffic from ethernet, Bluetooth, wireless (IEEE.802.11), and frame relay connections, among others, and stores that data for offline analysis.
+
+Recommendation 
+
+> Wireshark is recommended for use when in-depth network packet analysis is required. This powerful open-source tool allows users to capture, analyze, and dissect network traffic, providing insights into the communication between devices on a network.
+
 
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/a3f3e076-d440-46da-9f7f-94c81771908d)
@@ -655,11 +721,20 @@ This image shows the traffic that is captured by browsing the internet we can ch
 
 we type `http` search tab we get the all the http request in the capture.
 
+Service enumeration 
+
+> N/A
+
 ### TcpDump ###
 
-This program allows you to dump the traffic on a network. tcpdump is able to examine IPv4, ICMPv4, IPv6, ICMPv6, UDP, TCP, SNMP, AFS BGP, RIP, PIM, DVMRP, IGMP, SMB, OSPF, NFS and many other packet types.
+High Level summary 
 
-It can be used to print out the headers of packets on a network interface, filter packets that match a certain expression. You can use this tool to track down network problems, to detect attacks or to monitor network activities.
+> This program allows you to dump the traffic on a network. tcpdump is able to examine IPv4, ICMPv4, IPv6, ICMPv6, UDP, TCP, SNMP, AFS BGP, RIP, PIM, DVMRP, IGMP, SMB, OSPF, NFS and many other packet types.
+
+Recommendation 
+
+> It can be used to print out the headers of packets on a network interface, filter packets that match a certain expression. You can use this tool to track down network problems, to detect attacks or to monitor network activities.
+
 
 `sudo tcpdump -i eth0 -v ` 
 
@@ -670,9 +745,20 @@ we use `tcpdump` command to run tcpdump `-i` to specify interface here we are us
 when we are opening the website we get info which protocol being used and the header content of that protocol that is being used.
 
 
+Service enumeration
+
+> N/A
+
 ### Macchanger ###
 
-GNU MAC Changer is an utility that makes the maniputation of MAC addresses of network interfaces easier. MAC addresses are unique identifiers on networks, they only need to be unique, they can be changed on most network hardware.
+High Level summary 
+
+
+> GNU MAC Changer is an utility that makes the maniputation of MAC addresses of network interfaces easier. MAC addresses are unique identifiers on networks, they only need to be unique, they can be changed on most network hardware.
+
+Recommendation
+
+> It is recommended to use when we need a specific kind of mac to enter the target network.
 
 So we will try to change  original `MAC` of the machine .
 
@@ -688,34 +774,64 @@ Our previous `00:0c:29:6f:8e:75` we are changing to `00:a6:29:66:86:76`.
 
 we can see that the mac address is changed.
 
+Service enumeration
+
+> N/A
+
 
 ## Post exploitation ##
 
 
 ### Powersploit ###
 
-PowerSploit is a collection of PowerShell scripts that aid penetration testers and red teamers in various post-exploitation activities on Windows systems.
-It generally contains many powershell scripts that help in perform further exploitation in windows.
+> PowerSploit is a collection of PowerShell scripts that aid penetration testers and red teamers in various post-exploitation activities on Windows systems.
+> It generally contains many powershell scripts that help in perform further exploitation in windows.
+
+Recommendation 
+
+> It can used in situation we have to create a powershell based exploit or when we are designing a bad usb that will be used in windows.
+
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/131c0006-bede-41ff-9926-d2ac893c7c4c)
 
 We can see here there are many scripts like `Antivirusbypass` , `Codeexecution` etc.
 Suppose we send any powershell payload to windows machine we start listening for the incoming connection using `multi/handler` then we can get reverse shell .
 
+Service enumeration
+
+>some modules within Powersploit may be leveraged for information gathering during the post-exploitation phase, potentially leading to service enumeration on compromised systems.
+
 
 ### Netcat ###
 
-A simple Unix utility which reads and writes data across network connections using TCP or UDP protocol. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts. At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+High Level summary 
+
+> A simple Unix utility which reads and writes data across network connections using TCP or UDP protocol. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts. At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+
+Recommendation
+
+> It is recommended for use in various scenarios such as network testing, debugging, and file transfer. Its ability to establish connections, listen on ports, and transfer data makes it valuable for network exploration and troubleshooting.
 
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/79051cb9-c225-4e82-b886-f0e12711d516)
 
 suppose when generated and ran the payload in the target machine we got the reverse shell using netcat
 
+Service enumeration 
+
+> N/A
+
 
 ### Weevely ###
 
-Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
+High Level summary 
+
+> Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
+
+Recommendation 
+
+>Weevely is recommended for use in situations where a compact and stealthy webshell is needed for remote administration, post-exploitation, and lateral movement in web environments.
+
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/29f06f49-a102-40b7-afdb-a3e76988d446)
 
@@ -730,28 +846,57 @@ We upload the generated shell
 
 We connect to the uploaded shell and we get shell on the target site.
 
+Service enumeration
+
+> N/A
 
 ## Reporting Tools ##
 
 
 ### Cherry tree ###
 
-CherryTree is a hierarchical note taking application, featuring rich text, syntax highlighting, images handling, hyperlinks, import/export with support for multiple formats, support for multiple languages, and more.
+High Level summary 
+
+> CherryTree is a hierarchical note taking application, featuring rich text, syntax highlighting, images handling, hyperlinks, import/export with support for multiple formats, support for multiple languages, and more.\
+
+Recommendation 
+
+> It is recommended use for affective note and report making 
 
 ![Screenshot 2024-01-03 223924](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b2db26a5-34d4-40af-ae89-901049dcb1e5)
 
+Service enumeration 
+
+> N/A 
 
 ### Pipal ###
 
-Pipal is a password analysis and research tool used to analyze password lists and patterns, providing insights into password security and helping identify common or weak passwords.
+High Level summary 
+
+> Pipal is a password analysis and research tool used to analyze password lists and patterns, providing insights into password security and helping identify common or weak passwords.
+
+Recommendation 
+
+> It is recommended to use when we have analyze certain wordlist that is manually created and test it's efficiency.
 
 ![Screenshot 2024-01-03 225354](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/8a0a8f94-e3c6-455a-a0b1-c9737ecfc51d)
 
 so we  can see that it analyzed the sqlmap.txt and give the features in inside it.
 
+Service enumeration 
+
+> N/A 
+
+
 ### Cutycapt ###
 
-CutyCapt is a small cross-platform command-line utility to capture WebKit’s rendering of a web page into a variety of vector and bitmap formats, including SVG, PDF, PS, PNG, JPEG, TIFF, GIF, and BMP.
+High Level summary 
+
+> CutyCapt is a small cross-platform command-line utility to capture WebKit’s rendering of a web page into a variety of vector and bitmap formats, including SVG, PDF, PS, PNG, JPEG, TIFF, GIF, and BMP.
+
+Recommendation 
+
+> Cutycapt is recommended for use when there is a need to capture screenshots of web pages from the command line.
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/a42f9f97-2a12-4d40-bd7a-beff215bd596)
 
@@ -761,6 +906,9 @@ Here we are trying to get the instgram image
 
 When say `display insta.jpg` we get the above output.
 
+Service enumeration 
+
+> N/A 
 
 
 
@@ -768,7 +916,14 @@ When say `display insta.jpg` we get the above output.
 
 ### SET(Social Engineering Tool kit) ###
 
-The Social-Engineer Toolkit (SET) is an open-source Python-driven tool aimed at penetration testing around Social-Engineering.It can be used to perform various social engineering attacks like email phisphing, site phisphing etc.
+
+High Level summary 
+
+> The Social-Engineer Toolkit (SET) is an open-source Python-driven tool aimed at penetration testing around Social-Engineering.It can be used to perform various social engineering attacks like email phisphing, site phisphing etc.
+
+Recommendatiom 
+
+>  It is recommended use we have perform social engineering based attack for getting more info such username , password  this tool can  be used for fake emails, fake clone  of the website . 
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/acc723d5-d0d3-47c4-90fa-f80a4edb1674)
 
@@ -797,9 +952,21 @@ So this the cloned website we can see that it looks exactly like the original tr
 So we see here that successfully got email and password detials.
 
 
+Service enumeration 
+
+> N/A 
+
+
 ### Maltego ###
 
-Maltego is a tool that leverages open-source intelligence (OSINT).Maltego is a vital tool in the arsenal of a penetration tester. As a graphical link analysis tool, it lets you visualize connections within complex data sets, displaying interconnected links. By analyzing information from various sources such as public websites, email addresses, social media, and cryptocurrency transactions, Maltego aids in uncovering hidden relationships and patterns.
+High Level summary 
+
+> Maltego is a tool that leverages open-source intelligence (OSINT).Maltego is a vital tool in the arsenal of a penetration tester. As a graphical link analysis tool, it lets you visualize connections within complex data sets, displaying interconnected links. By analyzing information from various sources such as public websites, email addresses, social media, and cryptocurrency transactions, Maltego aids in uncovering hidden relationships and patterns.
+
+Recommendation 
+
+>  Maltego is recommended for use in situations where comprehensive data reconnaissance and visualization are crucial for investigations, threat intelligence, and cybersecurity analysis. And also used when we have limited info about of the target.
+
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/7bb03d56-b560-42c5-8716-3d55f42c8a01)
 
@@ -821,6 +988,11 @@ when say run all transformer we select many options like `what format file we sh
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/3b5dfbae-f2d8-4796-ae6a-06aa3f9be49c)
 
 So we can see here we got some info like `email,ip,google-analytics` this tools more useful when there many sensitive data exposure on website.
+
+Service enumeration 
+
+> N/A
+
 
 ### MsfVenom ###
 
