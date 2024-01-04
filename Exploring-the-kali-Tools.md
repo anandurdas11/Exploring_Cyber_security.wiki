@@ -127,8 +127,16 @@ Service enumeration
 
 ### Nikto ###
 
-- Nikto is a powerful tool used by hackers and penetration testers to scan websites for vulnerabilities. 
-- It helps identify the weakest link in a target, making attacks more efficient. It  requires specific types of information like IP addresses, web domains, or SSL-enabled websites to perform scans.
+High Level summary
+
+> 
+> - Nikto is a powerful tool used by hackers and penetration testers to scan websites for vulnerabilities. 
+> - It helps identify the weakest link in a target, making attacks more efficient. It  requires specific types of information like IP addresses, web domains, or SSL-enabled websites to perform scans.
+
+Recommendation
+
+> It can be recommended when we have to find well known vulnerabilities in website.
+
 
 `nikto -h ip or domain_name` 
 
@@ -150,11 +158,20 @@ this command helps to  scan website that uses https
 
 so we can see the output it is giving the ssl information 
 
+Service enumeration
+
+> N/A
+
 
 ### Legion ###
 
-This tool gives information about various services and other information machines like cves etc.
-It also gives info various scripts that can be used on the target.
+High Level summary
+
+> This tool gives information about various services and other information machines like cves etc. It also gives info various scripts that can be used on the target.
+
+Recommendation
+
+> It is recommended to use when we have to scan the ports of the target and get info about the services running on that port.
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/5ed51564-df84-4bb0-9836-7d11224544b4)
 
@@ -164,9 +181,18 @@ The image shows the various `services` that are running on the target machine
 
 The above image shows various `scripts` the machine is vulnerable too.
 
+Service enumeration
+
+> N/A
+
+
 ### Nmap Script ##
 
-The **N**map **S**cripting **E**ngine (NSE) is an incredibly powerful addition to Nmap, extending its functionality quite considerably. NSE Scripts are written in the _Lua_ programming language, and can be used to do a variety of things: from scanning for vulnerabilities, to automating exploits for them.
+> The **N**map **S**cripting **E**ngine (NSE) is an incredibly powerful addition to Nmap, extending its functionality quite considerably. NSE Scripts are written in the _Lua_ programming language, and can be used to do a variety of things: from scanning for vulnerabilities, to automating exploits for them.
+
+Recommendation
+
+> This can be  recommended when we have run certain prebuilt scripts against a particular port or service.
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/1d9f0c81-74fd-4fbf-98cb-c6d20fdab231)
 
@@ -175,6 +201,10 @@ So we can see that when run the scan on the targe machine `192.168.219.129` we g
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/4a20d1e1-e928-44a0-abf1-d5cfa63450cb)
 
 So we can see that we use anonymous as the username and password we get the fpt connection to target machine and we are `in!!!`.
+
+Service enumeration
+
+> Yes it can be used for service enumeration
 
 
 
