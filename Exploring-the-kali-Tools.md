@@ -188,6 +188,8 @@ Service enumeration
 
 ### Nmap Script ##
 
+High Level summary
+
 > The **N**map **S**cripting **E**ngine (NSE) is an incredibly powerful addition to Nmap, extending its functionality quite considerably. NSE Scripts are written in the _Lua_ programming language, and can be used to do a variety of things: from scanning for vulnerabilities, to automating exploits for them.
 
 Recommendation
@@ -212,6 +214,15 @@ Service enumeration
 
 
 ### Burp suite ###
+
+High Level summary
+
+> Burp Suite is a cybersecurity tool designed for web application security testing.
+> It is help in finds bugs in the websites and is gui based tool.
+
+Recommendation
+
+> It can used when we have perform web based attacks , login brute force attacks finding bugs etc.
 
 
 Burp Suite is a cybersecurity tool designed for web application security testing.
@@ -243,10 +254,21 @@ Here we are requesting a login we can see below how the request is send
 
 so we can manipulate the request and forward it or we can perform brutteforce and other attacks.
 
+Service enumeration
+
+> N/A
+
 
 ### What Web ###
 
-WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices.
+High Level summary
+
+> WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices.
+
+Recommendation
+
+> WhatWeb is recommended for use in situations where there's a need for quick and automated identification of web technologies and frameworks utilized by a given website.
+
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/88f396ec-d48c-4bbe-acc1-2800cf02f65c)
 
@@ -254,9 +276,20 @@ WhatWeb identifies websites. It recognises web technologies including content ma
 
 This command scans website with aggression level set to 1 -v is for more readablility 
 
+Service enumeration
+
+> N/A
+
+
 ### Dirbuster ###
 
-DirBuster is a multi threaded java application designed to brute force directories and files names on web/application servers. It helps in finding the hidden directories in the websites.
+High Level summary
+
+> DirBuster is a multi threaded java application designed to brute force directories and files names on web/application servers. It helps in finding the hidden directories in the websites.
+
+**Recommendation**
+
+> It is recommended to use when we got website and find the hidden directories.
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/5d6723fb-4971-47c7-9ab0-18fbd52431fc)
 
@@ -265,6 +298,10 @@ It take input the website url and the wordlist to use.
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ffecbe52-d4e4-4908-89f6-9dbc78dfffb0)
 
 So we can see after giving the url and selecting the wordlist it scans for the hidden directories.
+
+Service enumeration
+
+> N/A
 
 
 ## Database  Management ##
