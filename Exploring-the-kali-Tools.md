@@ -850,6 +850,45 @@ Service enumeration
 
 > N/A
 
+
+## Forensic Tools ##
+
+
+### Binwalk ###
+
+High-Level Summary
+
+> Binwalk is a great tool when we have a binary image and have to extract embedded files and executable codes out of them.
+
+Recommendations
+
+> It is even used to identify the files and codes which are embedded inside the firmware images. Binwalk is compatible with magic signatures for UNIX file utility as it uses libmagic library.
+
+
+Service Enumeration
+
+> N.A.
+
+
+
+### Autopsy
+
+High-Level Summary
+
+> Autopsy is a digital forensics tool that is used to gather the information form forensics. Or in other words, this tool is used to investigate files or logs to learn about what exactly was done with the system.
+
+Recommendations
+
+> It could even be used as a recovery software to recover files from a memory card or a pen drive.
+
+
+Service Enumeration
+
+> N.A.
+
+
+
+
 ## Reporting Tools ##
 
 
