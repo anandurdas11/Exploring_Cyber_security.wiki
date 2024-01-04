@@ -15,7 +15,13 @@
 
 ### Nmap ###
 
-NMAP, the Network Mapper. NMAP is designed for network exploration and security auditing. It can scan a host or series of hosts using IP packets looking for hosts and devices and the ports, services, and applications running on those hosts and devices.
+High Level summary 
+
+>  NMAP, the Network Mapper. NMAP is designed for network exploration and security    auditing. It can scan a host or series of hosts using IP packets looking for hosts and devices and the ports, services, and applications running on those hosts and devices.
+
+Recommendation
+
+> For identifying and assessing potential vulnerabilities within a target system or network. Its ability to perform comprehensive port scanning, service version detection, and operating system fingerprinting enables penetration testers to gain valuable insights into the target environment.
 
  NMAP SCAN TYPES
 
@@ -54,12 +60,21 @@ This -sP flag help in discovering the live hosts in the network
 
 ![Screenshot 2023-12-30 083309](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/84a4c23c-cbe5-4140-8e98-319d2a439937)
 
+Service enumeration 
+
+>  Nmap is capable of service enumeration, which involves identifying the services running on open ports.
 
 
 
 ### Netdiscover ###
 
-Netdiscover  used to inspect your network ARP traffic, or find network addresses using auto scan mode, which will scan for common local networks.
+High Level summary
+
+> Netdiscover  used to inspect your network ARP traffic, or find network addresses using auto scan mode, which will scan for common local networks.
+
+Recommendation
+
+> It can be used when we have to discover the live devices in the network
 
 
 	sudo netdiscover -r network_address
@@ -68,12 +83,20 @@ Netdiscover  used to inspect your network ARP traffic, or find network addresses
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/243e5085-d404-4493-886d-040ff50f23b4)
 
 
+Service enumeration
+
+> N/A
+
 
 ### Dmitry ###
 
-Dmitry stands for **DeepMagic** Information Gathering Tool. This tool is mainly used for informatation gathering it help in getting many useful info like
-emails related to website , finding subdomain , where the server is located etc.
+High Level summary
 
+> Dmitry stands for **DeepMagic** Information Gathering Tool. This tool is mainly used for informatation gathering it help in getting many useful info like emails related to website , finding subdomain , where the server is located etc.
+
+Recommendation
+
+> This command-line tool can be used in passive reconnaissance by extracting details such as subdomains, WHOIS information, network infrastructure, and email addresses associated with a target domain.
 
 	dmitry -s domain 
 
@@ -93,6 +116,9 @@ we can see in the above example the we are trying to find subdomain of ***amrita
 
 we can see that we got email  ganesh@am.amrita.edu 
 
+Service enumeration
+
+> N/A
 
 
 
