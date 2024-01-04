@@ -309,7 +309,13 @@ Service enumeration
 
 ### SqlMap ###
 
-sqlmap is an **open-source penetration tool** that automates the process of detecting and exploiting SQL injection flaws and taking over database servers.
+High Level summary
+
+> Sqlmap is an **open-source penetration tool** that automates the process of detecting and exploiting SQL injection flaws and taking over database servers.
+
+Recommendation
+
+>Sqlmap is recommended for use when conducting security assessments or penetration tests that involve identifying and exploiting SQL injection vulnerabilities in web applications.
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/65ee2b06-8841-4826-8d32-08ee8e34d523)
 
@@ -318,12 +324,22 @@ sqlmap is an **open-source penetration tool** that automates the process of de
 
 This command helps in scanning the specifying url and scanning for databases
 
+Service enumeration
+
+> N/A
+
 
 ## Password Attacks ##
 
 ### Hash Identifier ###
 
-As the name is it used to identify the type of hashes that is given as input further based on the hash information we can crack hash using any other tools.
+High Level summary 
+
+> As the name is it used to identify the type of hashes that is given as input further based on the hash information we can crack hash using any other tools.
+
+Recommendation
+
+> It is recommended to use when we got a unknown hash and we have to identify it.
 
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/194f32ed-f9b9-47f0-8380-05fe7ded9feb)
@@ -333,7 +349,14 @@ Is we can see in the above image the given input hash MD5
 
 ### Hashcat ###
 
-It is tool that is used for cracking the password hashes 
+High Level summary
+
+> Hashcat is a robust and versatile password-cracking tool designed for recovering lost or forgotten passwords by employing various attack methods, including brute-force, dictionary attacks, and advanced techniques like mask attacks.
+
+Recommendation 
+
+> It can be used when we have got a hash and we have crack it and can be used when we have to perform brutte force attack.
+
 
 suppose we have a password that is encrypted by md5 hash like this 
 
@@ -353,9 +376,21 @@ Here we can see that it showing that the password is cracked now if we try to re
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/1977b2b1-001b-4e82-8980-b1fe6e5de8b2)
 
+Service enumeration
+
+> N/A
+
+
 ### Medussa ###
 
-Medusa is a modular, speedy, and parallel, login brute-forcer. It is a very powerful and lightweight tool. Medusa tool is used to brute-force credentials in as many protocols as possible which eventually lead to remote code execution. It currently has over 21 modules, some of which are:  PcAnywhere, POP3, CVS, FTP etc.
+High Level summary 
+
+> Medusa is a modular, speedy, and parallel, login brute-forcer. It is a very powerful and lightweight tool. Medusa tool is used to brute-force credentials in as many protocols as possible which eventually lead to remote code execution. It currently has over 21 modules, some of which are:  PcAnywhere, POP3, CVS, FTP etc.
+
+Recommendation 
+
+>  It can be used when we have brutte force passwords of the some service running on the ports . 
+
 
 So lets try bruteforce into ssh of a user named `test`
 
@@ -366,14 +401,22 @@ So lets try bruteforce into ssh of a user named `test`
 This is command used here `-h` specify the host `-u` for username `-P` for password list `-M` for specifying the service `-n `  to specify the port and we can see here  that the password is 
 `12345`
 
+Service enumeration
 
+> By brutte forcing the credential of the  certain service lead to service enumeration.
 
 ## Wireless attacks ##
 
 
 ### Wifite ###
 
-Wifite is a tool to audit WEP or WPA encrypted wireless networks. It uses aircrack-ng, pyrit, reaver, tshark tools to perform the audit.
+High Level summary
+
+> Wifite is a tool to audit WEP or WPA encrypted wireless networks. It uses aircrack-ng, pyrit, reaver, tshark tools to perform the audit.
+
+Recommendation
+
+> It can be used for brutte forcing the wifi password with predefined list of password.
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b87d46a2-4528-4158-9d56-c9c468201260)
 
@@ -384,10 +427,20 @@ So in the above image we are using `wifite` with wordlist `rockyou.txt` , We can
 
 So it wait for `pmkid` capture then it performs `deauth` attack on the clients then captures the `handshake` and try to `crack` the password by `brutteforce`.
 
+Service enumeration
+
+> N/A
+
 
 ### Aircrack-ng ###
 
-Aircrack is an **all in one packet sniffer**, **WEP** and **WPA/WPA2 cracker**, **analyzing tool** and **a hash capturing tool**. It is a tool used for wifi hacking. It helps in capturing the package and reading the hashes out of them and even cracking those hashes by various attacks like dictionary attacks.
+High Level summary 
+
+> Aircrack is an **all in one packet sniffer**, **WEP** and **WPA/WPA2 cracker**, **analyzing tool** and **a hash capturing tool**. It is a tool used for wifi hacking. It helps in capturing the package and reading the hashes out of them and even cracking those hashes by various attacks like dictionary attacks.
+
+Recommendation 
+
+> It can be used for cracking the wifi passwords and can be used  to create fake access points .
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b3313f52-df0f-4f91-b3d4-3a219edd1b53)
 
@@ -414,7 +467,11 @@ For sending  the `deauthentication` following the command :
 
 ![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/770a93f7-c68e-45d6-80e8-b4bd2d1caaed)
 
-It wait and capture the packet and using the .pcap file we can crack the password 
+It wait and capture the packet and using the .pcap file we can crack the password
+
+Service enumeration
+
+> N/A 
 
 ### Reaver ###
 
