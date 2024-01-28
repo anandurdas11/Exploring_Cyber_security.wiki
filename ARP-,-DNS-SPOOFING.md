@@ -7,7 +7,7 @@
  
 ### Familiarization with tool ###
 
-![[Pasted image 20240128201614.png]]
+![Screenshot 2024-01-28 201532](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/b5450883-ad88-4e55-bcbf-ed23151b2b65)
 
 So here we set  the interface on which have to start sniffing and related attacks. Then we start sniffing on the interface.
 
@@ -32,21 +32,21 @@ So here we set  the interface on which have to start sniffing and related attack
 
 > First we discover all the hosts and choose the target on which we want to perform Arp spoofing attack.
 
-![[Pasted image 20240128225426.png]]
+![Screenshot 2024-01-28 225105](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/eeb667ab-bd82-4aa5-8aac-d830a5d5609a)
 
 > So here the target is `192.168.219.142` and the target gateway is `192.168.219.2`
 
 we set  `192.168.219.2` as target 1 and as target 2 `192.168.219.142`
 
-![[Pasted image 20240128230122.png]]
+![Screenshot 2024-01-28 230118](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/bdea40b5-bb4c-4c2f-b661-7ab563985ef6)
 
 So the targets  are set in targets list 
 
-![[Pasted image 20240128230446.png]]
+![Screenshot 2024-01-28 230443](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/f3470e2e-f999-43be-aa86-8c40cc09776d)
 
 Then we perform the arp poisoning attack
 
-![[Pasted image 20240128230806.png]]
+![Screenshot 2024-01-28 230751](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/fbe7baf6-a2c4-4cf7-93b4-a2a9f0a45f6f)
 
 Now we can see that we are able to see the traffic.
 So our attack is successful.
@@ -54,7 +54,7 @@ So our attack is successful.
 ### Splunk Logs ###
 
 
-![[Pasted image 20240128231730.png]]
+![Screenshot 2024-01-28 231722](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/769ee021-27c6-4911-a881-6d96f55cd02e)
 
 When analyze the splunk reports we can see that http request was successful but there was no sign of showing arp spoof.
 
@@ -83,30 +83,31 @@ When analyze the splunk reports we can see that http request was successful but 
 >
 >And we also have to modify `/etc/ettercap/etter.conf` file and `/etc/ettercap/etter.dns` to change to perform the dns spoofing attack.
 
-![[Pasted image 20240128233758.png]]
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/fca8dcc7-01ab-4d39-b307-c9924164f24d)
 
 >we will turn on the redirection and which website we spoof the DNS.
 >So first start the dns spoofing using the plugin in the Ettercap plugins.
 
-![[Pasted image 20240128234138.png]]
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/cab4d2fb-b0ff-4734-a6ef-9e0202974c17)
 
 > So we can see that we have dns_spoof plugin. After starting the dns spoofing we will use
 > Arp poisoning again to make the attack successful.
 
-![[Pasted image 20240128234653.png]]
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ddc7f7f5-00f5-426b-8101-7c49444d0b10)
 
 > We will add all the gate way as the first target and others host as the second target.
 
 Now if we try to navigate to the specified website it should goto Apache server running on the attacker machine.
 
-![[Pasted image 20240128235054.png]]
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/2ce0ec11-8d4d-4a29-8e4f-7c14963de6fd)
 
 So the attack is successful.
 
 
 ### Splunk Logs ###
 
-![[Pasted image 20240128235327.png]]
+![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/86498b5c-7516-4f08-ab18-471df8335635)
+
 
 So we can see in the splunk logs that we were redirected to other website that is a Apache server.
  
